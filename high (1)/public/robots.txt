@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peaceful-kelpie-c6fa40.netlify.app/sitemap.xml
