@@ -1,0 +1,6 @@
+{
+  "name": "VELORA — Level 52 Rooftop Dining & Terrace",
+  "description": "VELORA is a luxury Level 52 penthouse coffee house, twilight cocktail bar, wood-fired dining room, and open-air terrace experience above the clouds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
